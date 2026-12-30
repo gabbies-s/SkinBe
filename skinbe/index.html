@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="SkinBe: skincare simples, acessível e pensado para o seu dia a dia.">
+<title>SkinBe | Sua pele pode ser</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+<header class="header">
+  <nav class="navbar navbar-expand-lg" aria-label="Menu principal">
+    <a href="index.html" class="logo">SkinBe<sup>®</sup></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menu"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="menu"><ul class="nav-links"><li><a href="index.html" class="active" aria-current="page">Início</a></li><li><a href="pages/produtos.html">Produtos</a></li><li><a href="pages/sobre.html">Sobre</a></li><li><a href="pages/contato.html">Contato</a></li></ul></div>
+    <div class="nav-icons"><button type="button" class="icon-btn" aria-label="Buscar"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></button><button type="button" class="icon-btn" aria-label="Minha conta"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg></button><button type="button" class="icon-btn" aria-label="Sacola, 0 itens"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="bag-count" aria-hidden="true">0</span></button></div>
+  </nav>
+</header>
+<main id="conteudo">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="flor" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1"><path d="M50 50C36 38 36 14 50 8c14 6 14 30 0 42z"/><path d="M50 50C36 38 36 14 50 8c14 6 14 30 0 42z" transform="rotate(72 50 50)"/><path d="M50 50C36 38 36 14 50 8c14 6 14 30 0 42z" transform="rotate(144 50 50)"/><path d="M50 50C36 38 36 14 50 8c14 6 14 30 0 42z" transform="rotate(216 50 50)"/><path d="M50 50C36 38 36 14 50 8c14 6 14 30 0 42z" transform="rotate(288 50 50)"/><circle cx="50" cy="50" r="4"/></symbol></svg>
+<section class="hero">
+  <div class="hero-content" data-aos="fade-right" data-aos-duration="1000">
+    <p class="eyebrow">Sua pele pode ser</p>
+    <h1>O que você <span>quiser.</span></h1>
+    <p class="hero-description">Uma rotina de skincare pensada para cuidar da sua pele todos os dias, com qualidade, ciência e muito carinho.</p>
+    <a href="pages/produtos.html" class="btn">CONHEÇA A SKINBE <span aria-hidden="true">→</span></a>
+  </div>
+  <div class="hero-product" data-aos="fade-left" data-aos-duration="1000">
+    <img src="img/hero.jpg" alt="Sérum Hidratante SkinBe com a caixa da embalagem">
+  </div>
+</section>
+
+<section class="products-section">
+  <div class="section-heading" data-aos="fade-up">
+    <div><p class="eyebrow">Produtos em destaque</p><h2>Cuidados essenciais<br>para a sua pele</h2></div>
+    <div class="product-filters" role="group" aria-label="Filtrar produtos por categoria">
+      <button type="button" class="filter active" data-filter="todos" aria-pressed="true">Todos</button>
+      <button type="button" class="filter" data-filter="limpeza" aria-pressed="false">Limpeza</button>
+      <button type="button" class="filter" data-filter="serums" aria-pressed="false">Séruns</button>
+      <button type="button" class="filter" data-filter="hidratacao" aria-pressed="false">Hidratação</button>
+      <button type="button" class="filter" data-filter="protecao" aria-pressed="false">Proteção</button>
+    </div>
+  </div>
+  <p id="catalogCount" class="visually-hidden" role="status" aria-live="polite"></p>
+  <div class="products-grid">
+    <article class="product-card" data-category="serums" data-aos="fade-up" data-aos-delay="0">
+      <div class="product-image serum"><img src="img/produtos/hydrate.png" alt="SkinBe Hydrate" loading="lazy"></div>
+      <div class="product-info">
+        <h3>SkinBe Hydrate</h3><p>Sérum Hidratante</p><small>Chá Verde + Aloe Vera</small>
+        <strong>R$ 89,90</strong>
+        <a href="pages/produtos.html#produto-hydrate">Ver detalhes →</a>
+      </div>
+    </article>
+    <article class="product-card is-soldout" data-category="serums" data-aos="fade-up" data-aos-delay="80">
+      <div class="product-image serum"><img src="img/produtos/glow.png" alt="SkinBe Glow" loading="lazy"><span class="sold-badge">Esgotado</span></div>
+      <div class="product-info">
+        <h3>SkinBe Glow</h3><p>Sérum Iluminador</p><small>Vitamina C + Niacinamida</small>
+        <strong>R$ 99,90 (esgotado)</strong>
+        <a href="pages/produtos.html#produto-glow">Ver detalhes →</a>
+      </div>
+    </article>
+    <article class="product-card" data-category="limpeza" data-aos="fade-up" data-aos-delay="160">
+      <div class="product-image cleanser"><img src="img/produtos/clean.png" alt="SkinBe Clean" loading="lazy"></div>
+      <div class="product-info">
+        <h3>SkinBe Clean</h3><p>Gel de Limpeza</p><small>Limpeza suave e equilibrada</small>
+        <strong>R$ 59,90</strong>
+        <a href="pages/produtos.html#produto-clean">Ver detalhes →</a>
+      </div>
+    </article>
+    <article class="product-card" data-category="hidratacao" data-aos="fade-up" data-aos-delay="320">
+      <div class="product-image cream"><img src="img/produtos/care.png" alt="SkinBe Care" loading="lazy"></div>
+      <div class="product-info">
+        <h3>SkinBe Care</h3><p>Hidratante Facial</p><small>Hidratação prolongada</small>
+        <strong>R$ 79,90</strong>
+        <a href="pages/produtos.html#produto-care">Ver detalhes →</a>
+      </div>
+    </article>
+    <article class="product-card" data-category="protecao" data-aos="fade-up" data-aos-delay="0">
+      <div class="product-image sunscreen"><img src="img/produtos/protect.png" alt="SkinBe Protect" loading="lazy"></div>
+      <div class="product-info">
+        <h3>SkinBe Protect</h3><p>Protetor Solar FPS 50</p><small>Toque seco e alta proteção</small>
+        <strong>R$ 69,90</strong>
+        <a href="pages/produtos.html#produto-protect">Ver detalhes →</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="benefits">
+  <div class="benefits-title" data-aos="fade-right"><p class="eyebrow">Por que escolher a SkinBe?</p><h2>Mais do que beleza,<br>é cuidado de verdade.</h2></div>
+  <article class="benefit" data-aos="fade-up" data-aos-delay="100"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19c0-8 5-14 15-14 0 9-5 14-13 14"/><path d="M5 19c3-5 6-8 11-10"/></svg><h3>Ingredientes selecionados</h3><p>Ativos que respeitam a sua pele.</p></article>
+  <article class="benefit" data-aos="fade-up" data-aos-delay="200"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c4 5 6 8 6 11a6 6 0 0 1-12 0c0-3 2-6 6-11z"/></svg><h3>Hidratação profunda</h3><p>Pele saudável e radiante todos os dias.</p></article>
+  <article class="benefit" data-aos="fade-up" data-aos-delay="300"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></svg><h3>Rotina simplificada</h3><p>Produtos pensados para o seu dia a dia.</p></article>
+  <article class="benefit" data-aos="fade-up" data-aos-delay="400"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 14H4L12 3z"/><path d="M12 9v4M10.5 11.5L12 13l1.5-1.5"/></svg><h3>Beleza consciente</h3><p>Com práticas sustentáveis e responsáveis.</p></article>
+</section>
+
+<section class="about-preview">
+  <div class="about-image" data-aos="fade-right">
+    <img src="img/sobre-rosto.jpg" alt="Mulher de olhos fechados com a mão no rosto, pele luminosa">
+    <svg class="flor" viewBox="0 0 100 100" aria-hidden="true"><use href="#flor"/></svg>
+  </div>
+  <div class="about-content" data-aos="fade-left">
+    <p class="eyebrow">Sobre a SkinBe</p>
+    <h2>Beleza real, todos os dias.</h2>
+    <p>A SkinBe nasceu com o propósito de tornar o cuidado com a pele simples, acessível e prazeroso. Acreditamos que toda pele é única e tem o seu próprio brilho. Por isso, desenvolvemos produtos com ativos eficazes, texturas leves e fórmulas que respeitam o seu tempo e a sua rotina.</p>
+    <a href="pages/sobre.html" class="btn">SAIBA MAIS <span aria-hidden="true">→</span></a>
+  </div>
+  <div class="about-decoration" aria-hidden="true"><span>SIMPLES</span><span>CIÊNCIA</span><span>BELEZA</span><span>VOCÊ</span><svg class="flor" viewBox="0 0 100 100" aria-hidden="true"><use href="#flor"/></svg></div>
+</section>
+
+<section class="cta" data-aos="fade-up">
+  <div><h2>Encontre a sua rotina ideal de cuidados.</h2><p>Descubra os produtos perfeitos para o seu tipo de pele.</p></div>
+  <a href="pages/produtos.html" class="btn light">VER TODOS OS PRODUTOS <span aria-hidden="true">→</span></a>
+  <svg class="flor cta-flor" viewBox="0 0 100 100" aria-hidden="true"><use href="#flor"/></svg>
+</section>
+
+<section class="testimonials">
+  <div class="testimonial-title" data-aos="fade-up"><p class="eyebrow">O que nossas clientes dizem</p><h2>Pele linda e saudável,<br>de verdade.</h2></div>
+  <article class="testimonial" data-aos="fade-up" data-aos-delay="100"><div class="stars" aria-label="5 estrelas">★★★★★</div><p>"Amei a textura e o resultado! Minha pele nunca esteve tão hidratada e bonita."</p><strong>Mariana S.</strong><small>Goiânia - GO</small></article>
+  <article class="testimonial" data-aos="fade-up" data-aos-delay="200"><div class="stars" aria-label="5 estrelas">★★★★★</div><p>"Produtos incríveis, qualidade realmente perceptível desde a primeira semana."</p><strong>Juliana P.</strong><small>São Paulo - SP</small></article>
+  <article class="testimonial" data-aos="fade-up" data-aos-delay="300"><div class="stars" aria-label="5 estrelas">★★★★★</div><p>"A SkinBe se tornou parte da minha rotina. Eu recomendo de olhos fechados!"</p><strong>Beatriz L.</strong><small>Curitiba - PR</small></article>
+</section>
+</main>
+<footer class="footer">
+  <div class="footer-main">
+    <div class="footer-brand"><a href="index.html" class="logo">SkinBe<sup>®</sup></a></div>
+    <nav class="footer-links" aria-label="Rodapé"><a href="index.html">Início</a><a href="pages/produtos.html">Produtos</a><a href="pages/sobre.html">Sobre</a><a href="pages/contato.html">Contato</a></nav>
+    <div class="footer-social"><a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor"/></svg></a><a href="#" aria-label="TikTok"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.4 2.6 2 4.2 5 4.5"/></svg></a><a href="#" aria-label="Pinterest"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10.5 18l1.5-7.5"/><path d="M9.5 10.2c.4-2 3.8-2.6 4.8-.8.9 1.7-.3 4.1-2.2 4.1-.8 0-1.3-.5-1.5-1"/></svg></a><a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10 9.5l5 2.5-5 2.5z" fill="currentColor"/></svg></a></div>
+    <form class="newsletter" id="newsletterForm" novalidate>
+      <h3>Receba novidades e promoções</h3>
+      <div class="newsletter-form">
+        <input type="email" id="newsletterEmail" placeholder="Seu e-mail" aria-label="Seu e-mail">
+        <button type="submit" aria-label="Assinar newsletter">→</button>
+      </div>
+      <small id="newsletterMsg" class="newsletter-msg" role="status"></small>
+    </form>
+  </div>
+  <div class="footer-bottom"><p>© 2026 SkinBe. Todos os direitos reservados.</p><div><span>Termos de uso</span><span>Política de privacidade</span></div></div>
+</footer>
+<button id="backToTop" class="back-to-top" type="button" aria-label="Voltar ao topo">↑</button>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
